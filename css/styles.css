@@ -1,19 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap');
+@import url(https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap);
 
 :root {
     --green: #39452b;
     --cream: #f5f0e6;
     --anthracite: #292b2b;
     --serif: Fraunces, Georgia, serif;
-    --sans: "DM Sans", Arial, sans-serif;
+    --sans: "DM Sans", Arial, sans-serif
 }
 
 * {
-    box-sizing: border-box;
+    box-sizing: border-box
 }
 
 html {
-    scroll-behavior: smooth;
+    scroll-behavior: smooth
 }
 
 body {
@@ -22,7 +22,7 @@ body {
     color: var(--anthracite);
     font-family: var(--sans);
     line-height: 1.5;
-    overflow-x: hidden;
+    overflow-x: hidden
 }
 
 img,
@@ -31,16 +31,16 @@ video,
 iframe {
     max-width: 100%;
     display: block;
-    height: auto;
+    height: auto
 }
 
 a {
-    color: inherit;
+    color: inherit
 }
 
 .skip {
     position: absolute;
-    left: -999px;
+    left: -999px
 }
 
 .skip:focus {
@@ -48,7 +48,7 @@ a {
     top: 1rem;
     background: var(--cream);
     z-index: 10;
-    padding: .7rem;
+    padding: .7rem
 }
 
 header {
@@ -58,7 +58,7 @@ header {
     padding: 0 clamp(1rem, 4vw, 4rem);
     gap: 1.2rem;
     min-height: 78px;
-    border-bottom: 1px solid var(--anthracite);
+    border-bottom: 1px solid var(--anthracite)
 }
 
 .brand {
@@ -67,13 +67,13 @@ header {
     font-weight: 700;
     letter-spacing: -.07em;
     text-decoration: none;
-    color: var(--anthracite);
+    color: var(--anthracite)
 }
 
 .brand span {
     font-size: .7em;
     color: var(--green);
-    letter-spacing: 0;
+    letter-spacing: 0
 }
 
 nav {
@@ -85,19 +85,19 @@ nav {
     padding: 0 1rem;
     width: 100%;
     align-items: center;
-    grid-column: 2;
+    grid-column: 2
 }
 
 nav a,
 .phone {
     color: var(--anthracite);
     font-size: .88rem;
-    text-decoration: none;
+    text-decoration: none
 }
 
 .phone {
     font-weight: 700;
-    white-space: nowrap;
+    white-space: nowrap
 }
 
 .header-actions {
@@ -107,30 +107,30 @@ nav a,
     margin-left: auto;
     flex-shrink: 0;
     padding-left: 1rem;
-    justify-self: end;
+    justify-self: end
 }
 
 .socials {
-    display: none;
+    display: none
 }
 
 nav a[aria-current=page] {
     text-decoration: underline;
     text-decoration-color: var(--green);
-    text-underline-offset: .4rem;
+    text-underline-offset: .4rem
 }
 
 .hero {
     min-height: calc(100vh - 78px);
     display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr)
 }
 
 .hero-copy {
     padding: clamp(4rem, 11vw, 10rem) clamp(1rem, 4vw, 4rem);
     display: flex;
     justify-content: center;
-    flex-direction: column;
+    flex-direction: column
 }
 
 .eyebrow {
@@ -139,7 +139,7 @@ nav a[aria-current=page] {
     letter-spacing: .13em;
     font-size: .72rem;
     font-weight: 700;
-    color: var(--green);
+    color: var(--green)
 }
 
 h1,
@@ -149,35 +149,35 @@ h3 {
     font-weight: 600;
     line-height: .99;
     letter-spacing: -.06em;
-    margin-top: 0;
+    margin-top: 0
 }
 
 h1 {
     font-size: clamp(3.4rem, 7vw, 7rem);
-    margin-bottom: 1.8rem;
+    margin-bottom: 1.8rem
 }
 
 h2 {
     font-size: clamp(2.7rem, 5vw, 5rem);
-    margin-bottom: 1.4rem;
+    margin-bottom: 1.4rem
 }
 
 em {
     color: var(--green);
-    font-style: italic;
+    font-style: italic
 }
 
 .lead {
     font-size: 1.05rem;
     max-width: 34rem;
-    color: var(--anthracite);
+    color: var(--anthracite)
 }
 
 .actions {
     display: flex;
     flex-wrap: wrap;
     gap: .8rem;
-    margin-top: 1.5rem;
+    margin-top: 1.5rem
 }
 
 .button {
@@ -190,13 +190,13 @@ em {
     font-weight: 700;
     background: var(--green);
     color: var(--cream);
-    border: 1px solid transparent;
+    border: 1px solid transparent
 }
 
 .outline {
     border: 1px solid var(--anthracite);
-    background: transparent;
-    color: var(--anthracite);
+    background: 0 0;
+    color: var(--anthracite)
 }
 
 .hero-mark {
@@ -205,7 +205,7 @@ em {
     padding: 2rem;
     background: var(--cream);
     border-left: 1px solid var(--anthracite);
-    text-align: center;
+    text-align: center
 }
 
 .hero-mark strong {
@@ -213,7 +213,7 @@ em {
     font-size: clamp(4rem, 8vw, 8rem);
     letter-spacing: -.1em;
     color: var(--green);
-    line-height: .75;
+    line-height: .75
 }
 
 .hero-mark small {
@@ -223,105 +223,105 @@ em {
     font-weight: 700;
     letter-spacing: .13em;
     text-transform: uppercase;
-    color: var(--anthracite);
+    color: var(--anthracite)
 }
 
 .section {
-    padding: clamp(4.5rem, 9vw, 9rem) clamp(1rem, 4vw, 4rem);
+    padding: clamp(4.5rem, 9vw, 9rem) clamp(1rem, 4vw, 4rem)
 }
 
 .story {
     max-width: 1300px;
-    margin: auto;
+    margin: auto
 }
 
 .two {
     display: grid;
     grid-template-columns: 1.2fr .8fr;
     gap: 3rem;
-    align-items: end;
+    align-items: end
 }
 
 .two p {
     max-width: 27rem;
-    margin-bottom: 1.8rem;
+    margin-bottom: 1.8rem
 }
 
 .features,
 .review-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
+    gap: 1.5rem
 }
 
 .features {
-    margin-top: 5rem;
+    margin-top: 5rem
 }
 
 .features article {
     border-top: 1px solid var(--anthracite);
-    padding-top: 1rem;
+    padding-top: 1rem
 }
 
 .features b {
     color: var(--green);
-    font-size: .8rem;
+    font-size: .8rem
 }
 
 .features h3 {
     font-size: 1.55rem;
-    margin: .5rem 0;
+    margin: .5rem 0
 }
 
 .reviews {
-    text-align: center;
+    text-align: center
 }
 
 .reviews h2 {
-    margin-bottom: 4rem;
+    margin-bottom: 4rem
 }
 
 .review-list {
     max-width: 1240px;
     margin: auto;
-    text-align: left;
+    text-align: left
 }
 
 .review-list article {
     border-top: 2px solid var(--green);
-    padding: 1.5rem 0;
+    padding: 1.5rem 0
 }
 
-.review-list article > div {
+.review-list article>div {
     color: var(--green);
-    letter-spacing: .1em;
+    letter-spacing: .1em
 }
 
 .review-list blockquote {
     font-family: var(--serif);
     font-size: 1.25rem;
     line-height: 1.25;
-    margin: 1.4rem 0;
+    margin: 1.4rem 0
 }
 
 .review-list p {
     font-size: .72rem;
     text-transform: uppercase;
-    letter-spacing: .1em;
+    letter-spacing: .1em
 }
 
 .rating {
     margin: 3rem 0 0;
-    font-size: .75rem;
+    font-size: .75rem
 }
 
 .rating strong {
     font-family: var(--serif);
-    font-size: 2.2rem;
+    font-size: 2.2rem
 }
 
 .rating span {
-    margin-left: .5rem;
+    margin-left: .5rem
 }
 
 .visit {
@@ -332,20 +332,20 @@ em {
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 2rem;
-    align-items: end;
+    align-items: end
 }
 
 .visit .eyebrow {
-    color: var(--cream);
+    color: var(--cream)
 }
 
 .visit h2 {
-    margin: 0;
+    margin: 0
 }
 
 .cream {
     background: var(--cream);
-    color: var(--anthracite);
+    color: var(--anthracite)
 }
 
 footer {
@@ -355,74 +355,34 @@ footer {
     gap: 1rem;
     align-items: start;
     background: var(--anthracite);
-    color: var(--cream);
+    color: var(--cream)
 }
 
 footer .brand,
 footer a {
-    color: var(--cream);
+    color: var(--cream)
 }
 
 footer p {
     margin: 0;
-    font-size: .8rem;
+    font-size: .8rem
 }
 
 .page {
     max-width: 1050px;
     margin: auto;
-    padding: clamp(4.5rem, 9vw, 9rem) clamp(1rem, 4vw, 4rem);
+    padding: clamp(4.5rem, 9vw, 9rem) clamp(1rem, 4vw, 4rem)
 }
 
 .page-intro {
-    max-width: 720px;
+    max-width: 720px
 }
 
-.note,
-.card,
-.contact-card {
+.card {
     margin-top: 3rem;
     background: var(--green);
     color: var(--cream);
-    padding: 1.5rem;
-}
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    gap: 1rem;
-    margin-top: 4rem;
-}
-
-.tile {
-    min-height: 250px;
-    background: var(--green);
-    color: var(--cream);
-    font-family: var(--serif);
-    font-size: 1.5rem;
-    padding: 1rem;
-    display: flex;
-    align-items: end;
-}
-
-.tile:nth-child(even) {
-    background: var(--anthracite);
-}
-
-.tile:nth-child(1) {
-    grid-column: span 7;
-}
-
-.tile:nth-child(2) {
-    grid-column: span 5;
-}
-
-.tile:nth-child(3) {
-    grid-column: span 4;
-}
-
-.tile:nth-child(4) {
-    grid-column: span 8;
+    padding: 1.5rem
 }
 
 .contact {
@@ -430,15 +390,15 @@ footer p {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
     gap: clamp(2rem, 5vw, 5rem);
     align-items: center;
-    min-height: 60vh;
+    min-height: 60vh
 }
 
 .card {
-    margin: 0;
+    margin: 0
 }
 
 .card h2 {
-    font-size: 2.3rem;
+    font-size: 2.3rem
 }
 
 .card dt {
@@ -446,98 +406,82 @@ footer p {
     font-size: .72rem;
     text-transform: uppercase;
     letter-spacing: .1em;
-    font-weight: 700;
+    font-weight: 700
 }
 
 .card dd {
-    margin: .25rem 0;
+    margin: .25rem 0
 }
 
 .card a {
-    color: var(--cream);
+    color: var(--cream)
 }
 
-.logo-showcase {
-    background: var(--cream);
-    padding: 0 clamp(1rem, 4vw, 4rem) 5rem;
-    text-align: center;
-}
-
-.logo-showcase img {
-    width: min(520px, 90%);
-    display: block;
-    margin: auto;
-}
-
-@media (max-width: 900px) {
+@media (max-width:900px) {
     header {
         grid-template-columns: auto 1fr auto;
         padding-top: 1rem;
-        padding-bottom: 1rem;
+        padding-bottom: 1rem
     }
 
     nav {
         width: 100%;
         justify-content: center;
         margin: 0;
-        padding: 0;
+        padding: 0
     }
 
     .header-actions {
-        padding-left: 1rem;
+        padding-left: 1rem
     }
 
     .hero,
     .two,
     .contact {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr
     }
 
     .hero-mark {
         border-left: 0;
-        border-top: 1px solid var(--anthracite);
+        border-top: 1px solid var(--anthracite)
     }
 
     .features,
     .review-list {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr 1fr
     }
 
     .visit {
-        display: block;
+        display: block
     }
 
     footer {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .gallery {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr 1fr
     }
 }
 
-@media (max-width: 640px) {
+@media (max-width:640px) {
     header {
         grid-template-columns: 1fr;
         align-items: center;
         padding: 1rem;
-        gap: .75rem;
+        gap: .75rem
     }
 
     nav {
         gap: .75rem 1rem;
         width: 100%;
         justify-content: center;
-        grid-column: 1;
+        grid-column: 1
     }
 
     nav a {
-        font-size: .72rem;
+        font-size: .72rem
     }
 
     .phone {
         font-size: .75rem;
-        white-space: normal;
+        white-space: normal
     }
 
     .header-actions {
@@ -545,77 +489,66 @@ footer p {
         gap: .6rem;
         padding-left: 0;
         margin-left: 0;
-        justify-self: start;
+        justify-self: start
     }
 
     .socials {
-        display: none;
+        display: none
     }
 
     .hero-copy {
         padding-top: 3.5rem;
-        padding-bottom: 3rem;
+        padding-bottom: 3rem
     }
 
     .hero-mark {
-        min-height: 250px;
+        min-height: 250px
     }
 
     .section {
         padding-top: 3.5rem;
-        padding-bottom: 3.5rem;
+        padding-bottom: 3.5rem
     }
 
     .actions {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: flex-start
     }
 
     .button {
         justify-content: center;
-        width: 100%;
+        width: 100%
     }
 
     .features,
     .review-list {
         grid-template-columns: 1fr;
-        gap: 1.5rem;
+        gap: 1.5rem
     }
 
     .review-list article {
-        padding: 1.25rem 0;
+        padding: 1.25rem 0
     }
 
     .visit {
-        padding: 2rem 1rem;
+        padding: 2rem 1rem
     }
 
     .page {
-        padding: 3.5rem 1rem;
-    }
-
-    .gallery {
-        grid-template-columns: 1fr;
-    }
-
-    .tile,
-    .tile:nth-child(n) {
-        grid-column: auto;
-        min-height: 200px;
+        padding: 3.5rem 1rem
     }
 
     footer {
         grid-template-columns: 1fr;
-        gap: 1.25rem;
+        gap: 1.25rem
     }
 
     .card,
-    .contact-card,
     .contact-intro {
-        padding: 1.5rem;
+        padding: 1.5rem
     }
 
     .contact-logo {
-        padding: 1.5rem 1rem 2rem;
+        padding: 1.5rem 1rem 2rem
     }
 }
