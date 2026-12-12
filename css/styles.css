@@ -53,17 +53,17 @@ a {
 
 header {
     display: grid;
-    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     align-items: center;
     padding: 0 clamp(1rem, 4vw, 4rem);
-    gap: 1.2rem;
-    min-height: 78px;
+    gap: 1.4rem;
+    min-height: 90px;
     border-bottom: 1px solid var(--anthracite)
 }
 
 .brand {
     font-family: var(--serif);
-    font-size: 1.32rem;
+    font-size: 1.5rem;
     font-weight: 700;
     letter-spacing: -.07em;
     text-decoration: none;
@@ -78,20 +78,21 @@ header {
 
 nav {
     display: flex;
-    gap: 1.8rem;
+    gap: 1rem 1.8rem;
     justify-content: center;
     flex: 1;
     margin: 0 auto;
     padding: 0 1rem;
     width: 100%;
     align-items: center;
-    grid-column: 2
+    grid-column: 2;
+    flex-wrap: wrap
 }
 
 nav a,
 .phone {
     color: var(--anthracite);
-    font-size: .88rem;
+    font-size: 1rem;
     text-decoration: none
 }
 
@@ -343,6 +344,17 @@ em {
     margin: 0
 }
 
+.visit>div:last-child p {
+    font-size: 1.12rem;
+    line-height: 1.55
+}
+
+.visit .button {
+    margin-top: .35rem;
+    padding: 1rem 1.3rem;
+    font-size: 1rem
+}
+
 .cream {
     background: var(--cream);
     color: var(--anthracite)
@@ -365,7 +377,7 @@ footer a {
 
 footer p {
     margin: 0;
-    font-size: .8rem
+    font-size: .98rem
 }
 
 .page {
@@ -419,7 +431,7 @@ footer p {
 
 @media (max-width:900px) {
     header {
-        grid-template-columns: auto 1fr auto;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
         padding-top: 1rem;
         padding-bottom: 1rem
     }
@@ -476,11 +488,11 @@ footer p {
     }
 
     nav a {
-        font-size: .72rem
+        font-size: .82rem
     }
 
     .phone {
-        font-size: .75rem;
+        font-size: .86rem;
         white-space: normal
     }
 
@@ -489,7 +501,7 @@ footer p {
         gap: .6rem;
         padding-left: 0;
         margin-left: 0;
-        justify-self: start
+        justify-self: center
     }
 
     .socials {
